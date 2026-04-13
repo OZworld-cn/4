@@ -1,0 +1,1 @@
+<template><div class="card"><h3>种子二维码追溯</h3><p>功能开发中...</p></div></template>

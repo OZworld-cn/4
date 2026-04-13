@@ -1,0 +1,1 @@
+<template><div class="card"><h3>种子库存管理</h3><p>功能开发中...</p></div></template>

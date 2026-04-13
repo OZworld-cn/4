@@ -1,0 +1,1 @@
+<template><div class="card"><h3>历史分析</h3><p>功能开发中...</p></div></template>
